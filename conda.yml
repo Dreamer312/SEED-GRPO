@@ -1,0 +1,15 @@
+# name: drg
+# channels:
+#   - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free
+#   - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main
+#   - defaults
+#   - https://repo.anaconda.com/pkgs/main
+#   - https://repo.anaconda.com/pkgs/r
+# dependencies:
+#   - python=3.10
+#   - pytorch-cuda=12.1
+#   - pytorch==2.5.1
+#   - torchaudio==2.5.1
+#   - torchvision==0.20.1
+
+#pip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cu121
