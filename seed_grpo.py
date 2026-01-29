@@ -25,7 +25,7 @@ import torch
 import tree
 import torch.distributed as dist
 from oat.actors.base import ActorBase
-from oat.algorithms.cmh_ppo import PPOActor, PPOArgs, PPOLearner
+from oat.algorithms.seed_ppo import PPOActor, PPOArgs, PPOLearner
 from oat.args import default_args_validation, get_default_args
 from oat.interface import get_program, lp
 from oat.oracles.base import PreferenceOracleBase, RewardOracleBase

@@ -1,11 +1,11 @@
 #export LD_LIBRARY_PATH=$(python -c "import sysconfig; print(sysconfig.get_config_var('LIBDIR'))"):$LD_LIBRARY_PATH
-export PYTHONPATH=$PYTHONPATH:/home/bmm-system/data/private/chenminghan/project/understand-r1-zero/oat
+export PYTHONPATH=$PYTHONPATH:/home/bmm-system/data/private/project/understand-r1-zero/oat
 # export NCCL_DEBUG=INFO
 
 
 # export WANDB_MODE=disabled
 
-python /home/bmm-system/data/private/chenminghan/project/seed_grpo.py \
+python /home/bmm-system/data/private/project/seed_grpo.py \
     --critic_type drgrpo \
     --gpus 8 \
     --enable_prefix_caching \
